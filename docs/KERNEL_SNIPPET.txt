@@ -1,0 +1,5 @@
+Add this to app/Http/Kernel.php inside $routeMiddleware:
+
+'role' => \App\Http\Middleware\RoleMiddleware::class,
+
+Do NOT overwrite your Kernel.php completely — just add the alias if missing.
